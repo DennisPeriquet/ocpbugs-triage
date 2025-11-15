@@ -42,7 +42,7 @@ Automated triaging system for OpenShift bug reports that analyzes, categorizes, 
 5. **Verify Configuration**:
    ```bash
    # Test JIRA CLI access
-   jira issue list -q "project = OCPBUGS" --limit 1
+   jira issue list -q "project = OCPBUGS" --paginate 1
    ```
 
 ## Quick Start
